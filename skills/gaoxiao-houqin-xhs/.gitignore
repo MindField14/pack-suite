@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
+
+# 采集过程的本地缓存与废图暂存（可重建，不入库）
+assets/原版素材/_probe.json
+assets/原版素材/_待补.json
+assets/原版素材/_美国候选.json
+assets/原版素材/_剔除/

@@ -1,0 +1,11 @@
+{
+  "name": "Buddy 积分助手",
+  "installedAt": 1794469590606,
+  "source": "marketplace",
+  "version": "1.1.0",
+  "skillId": "skill_2116441003375222784",
+  "pay_mode": 0,
+  "description_zh": "自动领取 WorkBuddy「Buddy 加油站」积分：每日签到、派喵喵旅行（出发/收明信片/领积分）、 成长计划任务领奖，生成每日积分播报并推送到飞书、企业微信、钉钉、Telegram 等 IM。 幂等可重复运行，支持试运行巡检与无人值守定时任务，客户端关着也能自动签到。",
+  "description_en": "Automatically claim WorkBuddy \"Buddy Fuel Station\" credits: daily check-in, Buddy cat travel (depart / collect postcard / claim), and growth-plan task rewards. Generates a daily credit digest and pushes it to Feishu, WeCom, DingTalk, Telegram, ServerChan or any custom webhook. Idempotent, dry-run capable, and designed for unattended scheduled runs.",
+  "iconSource": "letter:auto"
+}

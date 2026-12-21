@@ -1,0 +1,193 @@
+/* =============================================================================
+   中文网页排版 · 可直接粘贴的令牌层
+   配套 SKILL.md 使用；数值出处见 references/type-scale.md
+   用法：整段贴进全局样式，或按需挑用；页面里不要再写散装的字距/行高/圆角。
+   ============================================================================= */
+
+:root {
+  /* --- 字体栈：Apple 设备拿真 SF Pro，其余落 Inter（OFL），中文走苹方/雅黑 ---
+     注意：不要内嵌 SF Pro 的 woff2，授权不允许网页分发 */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro SC',
+    'Inter Variable', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI',
+    'Microsoft YaHei', 'Segoe UI Variable Text', 'Segoe UI', Roboto, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display',
+    'Inter Variable', 'PingFang SC', 'Microsoft YaHei UI',
+    'Segoe UI Variable Display', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+  /* --- 字号：iOS Dynamic Type 读数，一律 rem --- */
+  --text-caption-2: 0.6875rem; /* 11 角标，别放承载信息的中文长句 */
+  --text-caption: 0.75rem;     /* 12 */
+  --text-footnote: 0.8125rem;  /* 13 元信息 */
+  --text-subhead: 0.9375rem;   /* 15 表单说明 */
+  --text-callout: 1rem;        /* 16 导语 */
+  --text-body: 1.0625rem;      /* 17 正文下限 */
+  --text-title-3: 1.25rem;     /* 20 */
+  --text-title-2: 1.375rem;    /* 22 */
+  --text-title-1: 1.75rem;     /* 28 */
+  --text-large: 2.125rem;      /* 34 每屏唯一主标题 */
+
+  /* --- 行高：中文比拉丁需要更宽，正文在 Apple 值上再加 0.1~0.2 --- */
+  --leading-tight: 1.18;   /* 大标题 */
+  --leading-snug: 1.35;    /* 卡片标题 */
+  --leading-body: 1.75;    /* 中文正文 */
+  --leading-dense: 1.55;   /* 表格、密集 UI */
+
+  /* --- 字距：中文一律 0；只有拉丁大标题允许负值 --- */
+  --tracking-cjk: 0;
+  --tracking-display-latin: -0.02em; /* 仅 ≥28px 的纯拉丁 */
+  --tracking-small-latin-caps: 0.06em; /* 仅全大写拉丁标签 */
+
+  /* --- 度量：版心与阅读列分开定义 --- */
+  --width-site: 75rem;      /* 1200px 版心 */
+  --width-read: 36ch;       /* 中文正文 28~36 字/行 */
+  --space-unit: 0.25rem;    /* 4px 基准，一栏只用一套刻度 */
+  --space-section: clamp(2.25rem, 8vw, 6.5rem);
+
+  /* --- 圆角：控件胶囊化，内容块与控件同心 --- */
+  --radius-row: 0.875rem;
+  --radius-card: 1.25rem;
+  --radius-panel: 1.625rem;
+  --radius-pill: 999px;
+
+  /* --- 材质三档：内容实底，浮层接近实心，只有导航/控件用轻玻璃 --- */
+  --surface: #ffffff;
+  --surface-sunken: #fbfbfd;
+  --hairline: rgba(20, 20, 46, 0.07);
+  --hairline-row: rgba(20, 20, 46, 0.065);
+  --glass-light: rgba(255, 255, 255, 0.6);   /* 底下多为空白的导航条 */
+  --glass-heavy: rgba(255, 255, 255, 0.97);  /* 底下是密集中文的菜单/弹层 */
+  --blur-light: saturate(190%) blur(22px);
+  --blur-heavy: saturate(180%) blur(40px);
+
+  /* --- 动效：弹簧映射 ω₀=2π/response；界面默认临界阻尼不回弹 --- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1); /* iOS 抽屉曲线 */
+  --spring-response: 0.3;   /* 秒；0.3~0.4 是 Apple 给的默认区间 */
+  --spring-damping: 1;      /* 只有带动量的手势才降到 ~0.8 */
+}
+
+/* -----------------------------------------------------------------------------
+   基础层
+   ----------------------------------------------------------------------------- */
+html {
+  font-size: 100%; /* 尊重用户/系统字号，布局用 rem 跟着走 */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-cjk);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  letter-spacing: var(--tracking-cjk); /* 中文标题不要负字距 */
+  line-height: var(--leading-tight);
+  text-wrap: balance;      /* 标题断行要体面 */
+  word-break: keep-all;    /* 否则出现「燕京理工学/院」 */
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+  line-break: strict;      /* 中文标点避头尾 */
+}
+
+.num, td, th, time, caption {
+  font-variant-numeric: tabular-nums; /* 数字列要能竖着对齐 */
+}
+
+/* 图片尺寸必须由 CSS 决定：只写 width/height 属性时，
+   基础样式的 img{max-width:100%} 会让浏览器按内在宽度反推高度，撑爆布局 */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+img[data-fixed] {
+  max-width: none; /* 标志、头像这类"必须按设计尺寸显示"的图，配 data-fixed 用 */
+}
+
+/* -----------------------------------------------------------------------------
+   交互件的中文安全默认
+   ----------------------------------------------------------------------------- */
+
+/* 导航项/按钮/标签：容器被挤压时中文会一字一行，必须禁折行。
+   注意不要图省事写成对所有 a 生效——正文里的行内链接该换行时要能换行 */
+button, .btn, .nav-item, .segment, .chip, .badge, td .actions {
+  white-space: nowrap;
+}
+
+/* 分段控件：等分但下限锁在文本最小宽 → 任何屏宽都不切半字；
+   真放不下才横滚 + 吸附，而不是溢出被圆角裁掉 */
+.segmented {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(min-content, 1fr);
+  gap: 0.125rem;
+  padding: 0.25rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  border-radius: var(--radius-pill);
+  scrollbar-width: none;
+}
+
+.segmented > * {
+  scroll-snap-align: center;
+  min-height: 2.75rem; /* 44px 触摸下限，不是建议值 */
+}
+
+/* 阅读列：中文正文 28~36 字/行 */
+.measure {
+  max-width: var(--width-read);
+}
+
+/* 状态用「点 + 软色片 + 文字」，不整块染色 */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  height: 1.625rem;
+  padding-inline: 0.625rem;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-caption);
+  font-weight: 600;
+}
+
+/* -----------------------------------------------------------------------------
+   无障碍三档：系统设置必须被尊重，且不是"关掉反馈"而是换成温和等价物
+   ----------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 减少透明度：所有玻璃退成实心 */
+@media (prefers-reduced-transparency: reduce) {
+  .nav-bar, .menu, .sheet, .toast {
+    background: var(--surface) !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+
+/* 高对比：发丝线升级为实描边 */
+@media (prefers-contrast: more) {
+  :root {
+    --hairline: rgba(0, 0, 0, 0.45);
+    --hairline-row: rgba(0, 0, 0, 0.35);
+  }
+}

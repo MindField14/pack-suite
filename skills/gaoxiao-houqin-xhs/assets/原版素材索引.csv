@@ -1,0 +1,30 @@
+﻿素材id,卡id,库,流派,级别,授权,取哪一样,相对路径,作者,来源页,会看错在哪
+S01_mayuan,S01,流派库,南宋院体·边角,A,Public domain,几何动作,艺术史/S01_mayuan.jpg,Ma Yuan,"https://commons.wikimedia.org/wiki/File:Angler_on_a_Wintry_Lake,_by_Ma_Yuan,_1195.jpg",只取边角留白，别把整幅山水搬来
+S02_qinglv,S02,流派库,青绿山水,A,Public domain,色彩关系,艺术史/S02_qinglv.jpg,Wang Ximeng (王希孟),https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_(Bridge).jpg,只取石青石绿的面积关系，别照抄长卷
+S03_ruyao,S03,流派库,汝窑天青,A,CC0,色彩关系,艺术史/S03_ruyao.jpg,Daderot,"https://commons.wikimedia.org/wiki/File:Tripod_vessel,_Ru_ware,_China,_Northern_Song_Dynasty,_late_11th_or_early_12_century,_stoneware_-_Cincinnati_Art_Museum_-_DSC03179.JPG",只取天青一色，别做器物描边
+S04_qiqi,S04,流派库,漆器朱黑,B,CC BY-SA 4.0,色彩关系,艺术史/S04_qiqi.jpg,User:PericlesofAthens,"https://commons.wikimedia.org/wiki/File:Lacquerware_bowl,_Western_Han_Dynasty.JPG",只取朱黑二色对比，别加纹样
+S06_dunhuang,S06,流派库,敦煌壁画,A,Public domain,几何动作,艺术史/S06_dunhuang.jpg,Chinese artist(s) from the 10th century,"https://commons.wikimedia.org/wiki/File:Mogao_Cave_61,_painting_of_Mount_Wutai_monasteries.jpg",只取土红石绿的褪色关系，别贴飞天
+S07_hanhuaxiang,S07,流派库,汉画像石,A,Public domain,层级规则,艺术史/S07_hanhuaxiang.jpg,,"https://commons.wikimedia.org/wiki/File:Wu_liang_shrine_relief_depicting_xihe,_yi,_and_fusang_tree.jpg",只取剪影式平面层级，别做拓片肌理
+S08_gongbi,S08,流派库,工笔折枝,A,Public domain,几何动作,艺术史/S08_gongbi.jpg,Li Anzhong,https://commons.wikimedia.org/wiki/File:Li_Anzhong%27s_Bird_on_a_Branch.gif,只取折枝的边界，别加工笔线条
+S10_jinshi,S10,流派库,金石拓片,A,Public domain,层级规则,艺术史/S10_jinshi.jpg,Gabriel Devéria (1844–1899),https://commons.wikimedia.org/wiki/File:Liangzhou_stele_Tangut_rubbing.jpg,只取黑底白字的层级，别做斑驳做旧
+S12_shoujuan,S12,流派库,手卷,A,Public domain,几何动作,艺术史/S12_shoujuan.jpg,Zhang Zeduan,https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg,只取横向连续观看，别做长卷边框
+S14_toushi,S14,流派库,文艺复兴·一点透视,A,Public domain,几何动作,艺术史/S14_toushi.jpg,Raphael,https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg,只取一点透视的消失点，别画建筑
+S15_baluoke,S15,流派库,巴洛克·明暗对角,A,Public domain,几何动作,艺术史/S15_baluoke.jpg,Caravaggio,https://commons.wikimedia.org/wiki/File:The_Calling_of_Saint_Matthew_by_Carvaggio.jpg,只取明暗对角，别做宗教光斑
+S16_chuangguang,S16,流派库,荷兰黄金·窗光,A,Public domain,几何动作,艺术史/S16_chuangguang.jpg,Johannes Vermeer,https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_Girl_Reading_a_Letter_at_an_Open_Window.JPG,只取窗光方向，别加窗框
+S17_langman,S17,流派库,浪漫主义·背影与天,A,Public domain,几何动作,艺术史/S17_langman.jpg,Caspar David Friedrich,https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg,只取背影与天的比例，别让人变小
+S18_yinxiang,S18,流派库,印象派·同一处不同时刻,A,Public domain,色彩关系,艺术史/S18_yinxiang.jpg,Claude Monet,"https://commons.wikimedia.org/wiki/File:Haystacks,_Snow_Effect_1891_Claude_Monet_NGScotland.jpg",只取同一处不同光，别做笔触滤镜
+S20_goucheng,S20,流派库,构成主义·斜切红黑,A,Public domain,几何动作,艺术史/S20_goucheng.jpg,The original uploader was Clngre at English Wikipedia.,https://commons.wikimedia.org/wiki/File:Lithograph_by_El_Lissitzky_1919.jpg,只取红楔子斜轴，别做宣传画字
+S21_fenggepai,S21,流派库,风格派·网格三原色,A,Public domain,几何动作,艺术史/S21_fenggepai.jpg,Piet Mondrian,"https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",只取网格分割，别照抄三原色块
+S27_jiangong,S27,流派库,哥特·尖拱,B,CC BY-SA 3.0,几何动作,艺术史/S27_jiangong.jpg,Eusebius,"https://commons.wikimedia.org/wiki/File:Amiens_-_grandes_arches,_triforium_et_claire-voie.jpg",只取尖拱收拢，别做彩窗
+S29_shanmian,S29,流派库,中国·扇面,A,CC0,几何动作,艺术史/S29_shanmian.jpg,Fan Kuan,https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Fan-shaped_Album_Painting_-_1952.284_-_Cleveland_Museum_of_Art.jpg,只取扇形边界，别做扇骨装饰
+S33_nizan,S33,流派库,中国·倪瓒·一河两岸,A,Public domain,几何动作,艺术史/S33_nizan.jpg,Ni Zan,https://commons.wikimedia.org/wiki/File:Ni_Zan_-_Landscape.jpg,只取一河两岸三段，别题满诗
+S34_tulazhen,S34,流派库,古罗马·图拉真浮雕带,B,CC BY 2.0,层级规则,艺术史/S34_tulazhen.jpg,"Institute for the Study of the Ancient World from New York, United States of America",https://commons.wikimedia.org/wiki/File:Trajan%27s_Column_(III)_(7161067723).jpg,只取横向连续叙事，别雕饰
+S36_jingwu,S36,流派库,荷兰·静物,A,Public domain,几何动作,艺术史/S36_jingwu.jpg,Willem Kalf,https://commons.wikimedia.org/wiki/File:Willem_Kalf_-_Still-Life_-_WGA12089.jpg,只取物件聚成一盘，别做暗背景光
+G01_腾讯字体8度真斜体,T01,腾讯美工库,腾讯字体·8°切角,C,规格复刻·非官方美术资源,几何动作,游戏规格/G01_腾讯字体8度真斜体.jpg,按官方规格代码复刻,assets/原版素材/游戏官方出处.tsv,把 8° 当旋转就是构成主义斜轴，不是腾讯字体
+G02_TDesign色板栅格,T01,腾讯美工库,腾讯字体·8°切角,C,规格复刻·非官方美术资源,色彩关系,游戏规格/G02_TDesign色板栅格.jpg,按官方规格代码复刻,assets/原版素材/游戏官方出处.tsv,把品牌色铺成底＝拿交互色当地毯
+G03_企业族白容器,T01,腾讯美工库,腾讯字体·8°切角,C,规格复刻·非官方美术资源,层级规则,游戏规格/G03_企业族白容器.jpg,按官方规格代码复刻,assets/原版素材/游戏官方出处.tsv,白容器里再叠一层卡＝屏幕 UI 不是纸面
+G04_游戏族暗靛HUD,T04,腾讯美工库,火花·切角斜轴,C,规格复刻·非官方美术资源,几何动作,游戏规格/G04_游戏族暗靛HUD.jpg,按官方规格代码复刻,assets/原版素材/游戏官方出处.tsv,整圈边框＋四角花纹＝绿A 书叶的死法
+G05_原神七元素色表,M03,米哈游美工库,元素·一帧一码,C,规格复刻·非官方美术资源,色彩关系,游戏规格/G05_原神七元素色表.jpg,按官方规格代码复刻,assets/原版素材/游戏官方出处.tsv,六帧排六色＝帧序色阶，不是语义编码
+G06_明暗弹窗五星金,M02,米哈游美工库,祈愿·斜缝,C,规格复刻·非官方美术资源,色彩关系,游戏规格/G06_明暗弹窗五星金.jpg,按官方规格代码复刻,assets/原版素材/游戏官方出处.tsv,亮色铺满＝失去「重要／特殊界面」的含义
+G07_祈愿光柱斜缝,M02,米哈游美工库,祈愿·斜缝,C,规格复刻·非官方美术资源,几何动作,游戏规格/G07_祈愿光柱斜缝.jpg,按官方规格代码复刻,assets/原版素材/游戏官方出处.tsv,暗缝在户外照片里会读成现场一根杆
+G08_星域极细线,M04,米哈游美工库,星域·极细线,C,规格复刻·非官方美术资源,色彩关系,游戏规格/G08_星域极细线.jpg,按官方规格代码复刻,assets/原版素材/游戏官方出处.tsv,金边角隅＋满幅花纹＝腾讯游戏族换皮

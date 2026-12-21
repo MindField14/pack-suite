@@ -1,0 +1,19 @@
+{
+  "name": "gaoxiao-houqin-xhs",
+  "version": "1.0.0",
+  "description": "高校后勤小红书投稿 Skill：一组 6 张 3:4 图 + 1 篇文案，从选片、图像手法、文案写作到自审闸门与撞车检查。",
+  "author": {
+    "name": "MindField14"
+  },
+  "homepage": "https://github.com/MindField14/gaoxiao-houqin-xhs",
+  "repository": "https://github.com/MindField14/gaoxiao-houqin-xhs",
+  "license": "MIT",
+  "keywords": [
+    "xiaohongshu",
+    "skill",
+    "campus",
+    "content-creation",
+    "agent-skill"
+  ],
+  "skills": "./"
+}

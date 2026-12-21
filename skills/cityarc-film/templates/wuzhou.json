@@ -1,0 +1,578 @@
+{
+  "place": "梧州",
+  "english": "WUZHOU",
+  "sources": [
+    "https://paper.people.com.cn/rmrbhwb/pc/content/202501/16/content_30052220.html",
+    "https://paper.people.com.cn/rmrbhwb/html/2016-12/16/content_1736322.htm",
+    "https://gx.people.com.cn/n2/2021/0322/c384566-34633924.html",
+    "https://gx.wenming.cn/zt/xsdwmsj/wmsjwhgc/202107/t20210728_6125807.htm"
+  ],
+  "shots": [
+    {
+      "cn": "梧州",
+      "en": "WUZHOU",
+      "effect": "pagoda",
+      "file": "plates/w0.webp",
+      "ink": "light"
+    },
+    {
+      "cn": "藤县·醒狮",
+      "en": "TENGXIAN · LION DANCE",
+      "effect": "lion",
+      "file": "plates/w1.webp",
+      "ink": "light",
+      "dx": 0.192
+    },
+    {
+      "cn": "西江·日出",
+      "en": "XI RIVER · SUNRISE",
+      "effect": "cast",
+      "file": "plates/w15.webp",
+      "ink": "light"
+    },
+    {
+      "cn": "苍梧·茶山",
+      "en": "CANGWU · TEA HILLS",
+      "effect": "terraces",
+      "file": "plates/w16.webp",
+      "ink": "dark",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.486,
+        0.244
+      ]
+    },
+    {
+      "cn": "梧州·纸包鸡",
+      "en": "WUZHOU · PAPER-WRAPPED CHICKEN",
+      "effect": "steam",
+      "file": "plates/w9.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.333,
+        0.218
+      ]
+    },
+    {
+      "cn": "万秀·骑楼城",
+      "en": "WANXIU · QILOU ARCADES",
+      "effect": "blueprint",
+      "file": "plates/w2.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "cn": "万秀·骑楼夜色",
+      "en": "WANXIU · QILOU AT DUSK",
+      "effect": "lights",
+      "file": "plates/w2.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "cn": "梧州·宝巾花",
+      "en": "WUZHOU · BOUGAINVILLEA",
+      "effect": "petals",
+      "file": "plates/w8.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.355,
+        0.224
+      ]
+    },
+    {
+      "cn": "岑溪·岑溪红",
+      "en": "CENXI · RED GRANITE",
+      "effect": "mineral",
+      "file": "plates/w16.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.465,
+        0.229
+      ]
+    },
+    {
+      "cn": "岑溪·砂糖橘",
+      "en": "CENXI · SHATANG MANDARIN",
+      "effect": "pollen",
+      "file": "plates/w4.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.316,
+        0.29
+      ]
+    },
+    {
+      "cn": "藤县·江口荔",
+      "en": "TENGXIAN · JIANGKOU LYCHEE",
+      "effect": "dew",
+      "file": "plates/w4.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.366,
+        0.352
+      ]
+    },
+    {
+      "cn": "苍梧·六堡茶",
+      "en": "CANGWU · LIUBAO TEA",
+      "effect": "pour",
+      "file": "plates/w5.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.408,
+        0.309
+      ]
+    },
+    {
+      "cn": "梧州·龟苓膏",
+      "en": "WUZHOU · HERBAL JELLY",
+      "effect": "honey",
+      "file": "plates/w6.webp",
+      "ink": "dark",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.347,
+        0.331
+      ]
+    },
+    {
+      "cn": "龙圩·苍海湖",
+      "en": "LONGXU · CANGHAI LAKE",
+      "effect": "lotus",
+      "file": "plates/w3.webp",
+      "ink": "dark",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "cn": "长洲·人工宝石",
+      "en": "CHANGZHOU · SYNTHETIC GEMS",
+      "effect": "gem",
+      "file": "plates/w7.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.457,
+        0.383
+      ]
+    },
+    {
+      "cn": "万秀·龙母庙",
+      "en": "WANXIU · LONGMU TEMPLE",
+      "effect": "eaves",
+      "file": "plates/w2.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "cn": "桂江·鸳江大桥",
+      "en": "GUI RIVER · YUANJIANG BRIDGE",
+      "effect": "bridge",
+      "file": "plates/w12.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5406698564593302,
+        1,
+        1
+      ]
+    },
+    {
+      "cn": "蒙山·瑶绣",
+      "en": "MENGSHAN · YAO EMBROIDERY",
+      "effect": "stitch",
+      "file": "plates/w8.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.392,
+        0.249
+      ]
+    },
+    {
+      "cn": "梧州·冰泉豆浆",
+      "en": "WUZHOU · BINGQUAN SOY MILK",
+      "effect": "milk",
+      "file": "plates/w13.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.412,
+        0.286
+      ]
+    },
+    {
+      "cn": "六堡·茶饼",
+      "en": "LIUBAO · TEA CAKE",
+      "effect": "cap",
+      "file": "plates/w5.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.389,
+        0.344
+      ]
+    },
+    {
+      "cn": "桂江·江滩",
+      "en": "GUI RIVER · RIVER STONES",
+      "effect": "surf",
+      "file": "plates/w14.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.438,
+        0.232
+      ]
+    },
+    {
+      "cn": "西江·碧波",
+      "en": "XI RIVER · JADE WAVES",
+      "effect": "caustics",
+      "file": "plates/w14.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "cn": "岑溪·油茶花",
+      "en": "CENXI · CAMELLIA",
+      "effect": "blossom",
+      "file": "plates/m3.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.541,
+        0.26
+      ]
+    },
+    {
+      "cn": "藤县·太平米饼",
+      "en": "TENGXIAN · TAIPING RICE CAKE",
+      "effect": "pastry",
+      "file": "plates/w6.webp",
+      "ink": "dark",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.336,
+        0.334
+      ]
+    },
+    {
+      "cn": "岑溪·玉桂",
+      "en": "CENXI · CASSIA",
+      "effect": "spice",
+      "file": "plates/m2.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.362,
+        0.327
+      ]
+    },
+    {
+      "cn": "南渡·竹芒编",
+      "en": "NANDU · BAMBOO WEAVING",
+      "effect": "basket",
+      "file": "plates/m4.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ],
+      "arc": [
+        0.364,
+        0.238
+      ]
+    },
+    {
+      "cn": "三堡·米粉",
+      "en": "SANBAO · RICE NOODLES",
+      "effect": "noodles",
+      "file": "plates/m4.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.349,
+        0.196
+      ]
+    },
+    {
+      "cn": "蒙山·丝绸",
+      "en": "MENGSHAN · SILK",
+      "effect": "silk",
+      "file": "plates/w7.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.454,
+        0.246
+      ]
+    },
+    {
+      "cn": "岑溪·古典鸡",
+      "en": "CENXI · HERITAGE CHICKEN",
+      "effect": "feathers",
+      "file": "plates/m2.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.32,
+        0.215
+      ]
+    },
+    {
+      "cn": "梧州·腊肠",
+      "en": "WUZHOU · CURED SAUSAGE",
+      "effect": "lacquer",
+      "file": "plates/w9.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.349,
+        0.26
+      ]
+    },
+    {
+      "cn": "桂江·明月",
+      "en": "GUI RIVER · MOONRISE",
+      "effect": "moon",
+      "file": "plates/w14.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "cn": "岑溪·天龙顶",
+      "en": "CENXI · TIANLONG PEAK",
+      "effect": "ridge",
+      "file": "plates/w10.webp",
+      "ink": "dark",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "cn": "苍梧·新芽",
+      "en": "CANGWU · TEA BUDS",
+      "effect": "shoot",
+      "file": "plates/w13.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "cn": "藤县·石表山",
+      "en": "TENGXIAN · SHIBIAO MOUNTAIN",
+      "effect": "peak",
+      "file": "plates/w10.webp",
+      "ink": "dark",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "cn": "蒙山·永安王城",
+      "en": "MENGSHAN · YONGAN CITADEL",
+      "effect": "mist",
+      "file": "plates/w3.webp",
+      "ink": "dark",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "cn": "藤县·高桩狮",
+      "en": "TENGXIAN · POLE LION DANCE",
+      "effect": "leap",
+      "file": "plates/w12.webp",
+      "ink": "dark",
+      "crop": [
+        0,
+        0,
+        1,
+        0.5406698564593302
+      ]
+    },
+    {
+      "cn": "茶山·朝露",
+      "en": "TEA HILLS · MORNING DEW",
+      "effect": "glint",
+      "file": "plates/m3.webp",
+      "ink": "light",
+      "crop": [
+        0,
+        0.5,
+        1,
+        1
+      ],
+      "arc": [
+        0.443,
+        0.288
+      ]
+    },
+    {
+      "cn": "这里是",
+      "en": "THIS IS",
+      "effect": "city",
+      "file": "plates/w11.webp",
+      "ink": "light"
+    },
+    {
+      "cn": "梧州",
+      "en": "WUZHOU",
+      "effect": "pagoda",
+      "file": "plates/w0.webp",
+      "ink": "light"
+    }
+  ]
+}

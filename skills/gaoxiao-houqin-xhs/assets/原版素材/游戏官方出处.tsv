@@ -1,0 +1,16 @@
+﻿编号,层,名称,类型,URL,用途限制
+O01,腾讯,TDesign 官方设计价值观,官方,https://static.tdesign.tencent.com/design,品牌视觉与语义色口径来源；只取规格，不取 logo
+O02,腾讯,TDesign Web 设计语言整理（色阶／栅格／字重／四级灰）,第三方整理,https://github.com/kryoncode/TDesign-DESIGN/blob/main/TDesign-DESIGN.md,G02 的 12 栅格 / 3px·6px 圆角 / 400·600 两档字重
+O03,腾讯,腾讯字体 TTTGB-Medium（8° 真斜体与切角）,公开报道,https://baike.baidu.com/item/%E8%85%BE%E8%AE%AF%E5%AD%97%E4%BD%93,G01 的 8° 与切角；shear 不是 rotate
+O04,腾讯,微信绿 #07C160 色值,第三方色卡,https://colorarchive.org/brands/wechat,事实性 sRGB 值
+O05,腾讯,腾讯游戏「Spark More」品牌升级官方新闻,官方,https://gameinstitute.qq.com/news/detail/78,G04 游戏族出处
+O06,腾讯,移动电竞版式拆解（梯形阵列／动态栅格）,第三方拆解,https://www.opst.cn/26119.html,G04 HUD 长短条依据
+O07,米哈游,原神 UI 设计系统深度拆解（五层架构／七元素编码）,第三方拆解,http://mp.weixin.qq.com/s?__biz=MzY4NjI2ODAzMw==&mid=2247483737&idx=1&sn=e5ab7c5057586f3f9c939c1682e15caa,G05 语义色编码依据
+O08,米哈游,Curio《原神 UI 是什么风格》,第三方拆解,https://designbycurio.com/zh/learn/mihoyo-genshin-ui-2024,G08 宇宙渐变与「密度即丰富感」
+O09,米哈游,《原神》UE 分析（明暗弹窗拾色器实测）,第三方拆解,http://mp.weixin.qq.com/s?__biz=MzUzMTc4MTk1NQ==&mid=2247483715&idx=1&sn=782543d3e973afa4ce227f9128c80849,G06 的 #E3E2DD / #3F4555
+O10,米哈游,站酷《浅谈原神美术风格与 UI 视觉包装》,第三方拆解,https://m.zcool.com.cn/article/ZMTE4Mjg4NA==.html,G07 祈愿光柱
+O11,米哈游,萌娘百科 Genshincolor 七元素与品质色 HEX,社区色表,http://moegirl.org.cn/Template:Genshincolor/doc,G05 七个色号，非官方规范
+O12,米哈游,抽卡动画拆解（五星金流星）,第三方拆解,https://www.g7games.com/66535.html,G06 五星金 #DCA454
+O13,米哈游,HoYoverse 品牌色 #7BB1FF,第三方色卡,http://brandfetch.com/hoyoverse.com,G08 渐变起点
+O14,米哈游,HoYoverse 字标与蓝紫渐变圆环,第三方整理,https://1000logos.net/hoyoverse-logo/,G08 渐变终点 #B14AED
+—,全部,官方美术资源不整图内置,口径,见 references/original-materials.md,角色立绘 / UI 截图 / 图标 / logo / 游戏截图：不下载、不进成图、不对外发布

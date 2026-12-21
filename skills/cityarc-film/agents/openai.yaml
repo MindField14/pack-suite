@@ -1,0 +1,6 @@
+interface:
+  display_name: "CityArc · 万城一弧"
+  short_description: "从一个地名出发，编排弧形构图、动态场景和音乐，制作城市或省域短片"
+  default_prompt: "用 $cityarc-film 制作一支《杭州的弧度》。"
+  icon_large: "./assets/cityarc.svg"
+  brand_color: "#114340"

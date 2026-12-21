@@ -1,0 +1,8 @@
+# Codex 技能选择器的可选 UI 元数据（Codex harness 读取，不是给模型看的）。
+# SKILL.md 本身已可在 Codex 运行；此文件只让技能在选择器里显示中文名、短描述和默认提示词。
+# schema: interface.display_name / short_description / default_prompt / brand_color
+interface:
+  display_name: "高校后勤小红书投稿"
+  short_description: "高校后勤一组 6 张 3:4 图 + 1 篇文案，从选片到过审闸门"
+  default_prompt: "Use $gaoxiao-houqin-xhs 帮我们后勤出一组小红书投稿：6 张图 + 1 篇文案。"
+  brand_color: "#B23A2E"
